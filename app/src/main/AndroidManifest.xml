@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/car2"
+        android:label="Vinatger"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApp"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".negotationstatusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewnegoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".carsoon"
+            android:exported="false" />
+        <activity
+            android:name=".activity_termcondition"
+            android:exported="false" />
+        <activity
+            android:name=".activity_privacypolicy"
+            android:exported="false" />
+        <activity
+            android:name=".activity_my_order"
+            android:exported="false" />
+        <activity
+            android:name=".activity_contactus"
+            android:exported="false" />
+        <activity
+            android:name=".activity_aboutus"
+            android:exported="false" />
+        <activity
+            android:name=".OrderHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".thankyouActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity_negotiation"
+            android:exported="false" />
+        <activity
+            android:name=".BookActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NegotiateActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CarDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".item_input"
+            android:exported="false"
+            android:theme="@style/Theme.MyApp" />
+        <activity
+            android:name=".splash_Activity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".bnvActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OTPActivity"
+            android:exported="false" />
+        <activity
+            android:name=".first_anim"
+            android:exported="false" />
+        <activity
+            android:name=".login221Activity"
+            android:exported="false" />
+        <activity
+            android:name=".SingupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".f1Activity2"
+            android:exported="false" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

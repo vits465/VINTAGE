@@ -1,0 +1,81 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/blue" tools:context=".activity_privacypolicy">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#E1EEDD">
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="20dp"
+                android:layout_gravity="center_vertical"
+                android:background="@drawable/circle_background"
+                android:src="@drawable/ic_back"
+                android:contentDescription="Back button" />
+            <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="Privacy Policy" android:textSize="40dp" android:gravity="center" android:layout_marginStart="80sp" android:textColor="@color/black"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="1. Information We Collect" android:textSize="20dp" android:gravity="center" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="1.1 Personal Information When you use our app, we may collect: Name, email address, phone number Delivery address Payment details (processed securely by third-party payment providers) Prescription details, medical history, and doctor information (if applicable) 1.2 Non-Personal Information We may collect non-identifiable data, including: Device information (e.g., model, operating system, IP address) Usage statistics (e.g., features used, app performance) 1.3 Health Information As a pharmacy service, we may collect Protected Health Information (PHI) in compliance with: HIPAA (USA): Ensuring PHI confidentiality, security, and integrity GDPR (EU): Processing health data under Article 9(2) with explicit user consent Other Local Laws: Adhering to applicable regional regulations" android:textColor="@color/black" android:textSize="20dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center" android:text="2. How We Use Your Information" android:textColor="@color/black" android:textSize="20dp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="We use your information to: Process and deliver your medication orders Verify prescriptions and comply with legal regulations Provide customer support Improve app functionality and user experience Send order updates and promotional offers (with your consent)" android:textColor="@color/black" android:textSize="20dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardCornerRadius="10dp" app:cardElevation="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="3. Data Sharing and Disclosure" android:textColor="@color/black" android:textSize="20dp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center" android:text="We do not sell your personal data. However, we may share your information with: Pharmacies and Healthcare Providers: To fulfill prescription orders Payment Processors: For secure transactions Legal Authorities: If required by law Third-Party Service Providers: For analytics, marketing, or delivery services" android:textColor="@color/black" android:textSize="20dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="4. Data Security" android:textSize="20dp" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="We implement strict security measures, including: Encryption for data storage and transmission Access control and authentication mechanisms Regular security audits and compliance checks" android:gravity="center" android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="5. Your Choices and Rights" android:textSize="20dp" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="Depending on your location, you may have rights to: Under GDPR (EU): Access, update, or delete your personal data Restrict or object to data processing Data portability requests Withdraw consent at any time Under HIPAA (USA): Request copies of your health records Amend inaccuracies in your medical data Receive an accounting of disclosures" android:gravity="center" android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="6. Data Retention" android:textSize="20dp" android:gravity="center" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="We retain personal data for as long as necessary to:Provide pharmacy servicesComply with legal obligations (e.g., record retention laws)Resolve disputes and enforce agreements" android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="7. Third-Party Links" android:textSize="20dp" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center" android:text="Our app may contain links to external websites or services. We are not responsible for their privacy practices." android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="8. Children's Privacy" android:textSize="20dp" android:gravity="center" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="Our service is not intended for children under 13 (or as required by applicable law). If we discover a child’s data was collected without consent, we will delete it immediately." android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="9. International Data Transfers" android:textSize="20dp" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center" android:text="If we transfer your data outside your country, we ensure compliance with: GDPR’s Standard Contractual Clauses (SCCs) for EU users HIPAA-compliant safeguards for US users Local data protection laws in other regions " android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="10. Changes to This Policy" android:textSize="20dp" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center" android:text="We may update this Privacy Policy from time to time. We will notify you of significant changes via app notifications or email. " android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" app:cardElevation="10dp" app:cardCornerRadius="10dp" app:contentPadding="10dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:text="11. Contact Us" android:textSize="20dp" android:textStyle="bold" android:textColor="@color/black"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center" android:text="If you have any questions about this Privacy Policy, please contact us at: 📧medimate@gmail.com" android:textSize="20dp" android:textColor="@color/black"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnPolicy" android:backgroundTint="@color/green" android:padding="20dp" android:text="Back"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>

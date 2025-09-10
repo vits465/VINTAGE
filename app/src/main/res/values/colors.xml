@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pink">?attr/colorTertiaryFixedDim</color>
+    <color name="card_background">#FFF5F5F5</color>
+    <color name="primary_text">#1A237E</color>
+    <color name="secondary_text">#757575</color>
+    <color name="year_text">#FFFFFF</color>
+    <color name="favorite_icon">#FFC107</color>
+    <color name="button_background">#B71C1C</color>
+    <color name="sky">#2CBDCE</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <!-- In res/values/colors.xml -->
+        <color name="gray">#757575</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="chipBackground">#33FFFFFF</color>
+    <color name="chipStroke">#1F000000</color>
+    <color name="verified_badge">#4CAF50</color>
+    <color name="primaryColor">#6200EE</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_20">#fff</color>
+        <color name="primary">#6200EE</color>
+        <color name="primary_dark">#3700B3</color>
+        <color name="secondary">#03DAC6</color>
+        <color name="background">#F5F5F5</color>
+
+        <color name="divider">#E0E0E0</color>
+
+        <!-- Message Colors -->
+        <color name="sent_message">#E8F5E9</color>
+        <color name="received_message">#FFFFFF</color>
+        <color name="system_message">#FFF3E0</color>
+        <color name="message_stroke">#1A000000</color>
+
+        <!-- Text Colors -->
+        <color name="success">#4CAF50</color>
+        <color name="error">#F44336</color>
+
+
+        <color name="surface">#FFFFFF</color>
+        <color name="on_surface_variant">#49454F</color>
+        <color name="outline">#79747E</color>
+    <color name="primary_20">#336750A4</color>
+    <color name="surface_container">#FEFBFF</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_surface">#1D1B20</color>
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_light">#BBDEFB</color>
+
+    <!-- Text Colors -->
+
+    <!-- Status Colors -->
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="blue">#2196F3</color>
+
+    <!-- Background Colors -->
+    <color name="light_gray">#F5F5F5</color>
+
+        <!-- Vintage theme colors -->
+
+    <!-- Off-white vintage background -->
+        <color name="cardColor">#F8ECD9</color>            <!-- Cream card color -->
+        <color name="accentColor">#3D2B1F</color>          <!-- Dark brown text and accents -->
+        <color name="vintageRipple">#E0D1BE</color>         <!-- Ripple overlay color -->
+
+
+
+
+
+</resources>

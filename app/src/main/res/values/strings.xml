@@ -1,0 +1,77 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">version1</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="profile_image_desc">jsdhk</string>
+    <!-- In res/values/strings.xml -->
+
+    <string name="welcome_message">HELLO THERE, WELCOME BACK</string>
+    <string name="sign_in_continue">Sign In To Continue</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="mobile_hint">Mobile Number</string>
+    <string name="email_hint">Email</string>
+    <string name="register">Register</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login_here">Log In here!</string>
+    <string name="app_logo">App Logo</string>
+    <string name="product_image">Product image</string>
+    <string name="delete_item">Delete item</string>
+    <string name="amount">Amount:</string>
+    <string name="platform_fees">Platform fees:</string>
+    <string name="total_amount">Total Amount:</string>
+    <string name="confirm_checkout">Rent Out</string>
+    <string name="share">Share</string>
+    <string name="more_options">More options</string>
+    <string name="report">Report</string>
+
+
+    <!-- App Name -->
+
+
+    <!-- Toolbar -->
+    <string name="all_products">All Products</string>
+
+    <!-- Description Section -->
+    <string name="description">Description</string>
+    <string name="technical_specifications">Technical Specifications</string>
+    <string name="view_more_details">View More Details</string>
+
+    <!-- Action Buttons -->
+    <string name="negotiate">Negotiate</string>
+    <string name="rent_now">Rent Now</string>
+
+    <!-- Price Section -->
+    <string name="price_inclusive">(Inclusive of all taxes)</string>
+
+    <!-- Shared Strings -->
+
+    <string name="favorites">Add to Favorites</string>
+    <string name="report_issue">Report Issue</string>
+
+    <!-- Default Values -->
+    <string name="default_brand">Brand Name</string>
+    <string name="default_model">1965 Ford Mustang</string>
+    <string name="default_price">₹11,200</string>
+    <string name="default_rating">4.7</string>
+    <string name="default_description">Classic American muscle car with...</string>
+
+    <!-- Specification Labels -->
+    <string name="label_edition">Edition</string>
+    <string name="label_year">Year</string>
+    <string name="label_engine">Engine</string>
+    <string name="label_special_features">Special Features</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="desc_back_button">Navigate back</string>
+    <string name="desc_share_button">Share product details</string>
+    <string name="desc_favorite_button">Add to favorites</string>
+    <string name="desc_car_image">Car image</string>
+    <string name="verification_title">Verification Required</string>
+    <string name="verify_otp">Verify OTP</string>
+
+</resources>

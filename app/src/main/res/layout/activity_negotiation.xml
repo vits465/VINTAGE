@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FEFBE9"
+    android:fillViewport="true">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center_vertical"
+            android:background="@drawable/circle_background"
+            android:src="@drawable/ic_back"
+            android:contentDescription="Back button" />
+
+        <!-- Question Input -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Question"
+            android:textColor="#4E342E"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etQuestion"
+            android:backgroundTint="#E1EEDD"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Enter your question or negotiation terms..."
+            android:inputType="textMultiLine"
+            android:gravity="start|top"
+            android:padding="16dp"
+            android:background="@drawable/edittext_background"
+            android:textColor="#4E342E"
+            android:textSize="14sp"/>
+
+        <!-- Price Input -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Proposed Price"
+            android:textColor="#4E342E"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter amount"
+            android:backgroundTint="#E1EEDD"
+            android:inputType="numberDecimal"
+            android:padding="16dp"
+            android:background="@drawable/edittext_background"
+            android:textColor="#4E342E"
+            android:textSize="14sp"/>
+
+        <!-- Date Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Date"
+            android:textColor="#4E342E"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxBackgroundMode="outline"
+            app:boxCornerRadius="8dp"
+            app:boxStrokeColor="#6D4C41">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Select date"
+                android:background="#E1EEDD"
+                android:focusable="false"
+                android:textColor="#4E342E"
+                android:textSize="14sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Time Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Time"
+            android:textColor="#4E342E"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxBackgroundMode="outline"
+            app:boxCornerRadius="8dp"
+            app:boxStrokeColor="#6D4C41">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Select time"
+                android:background="#E1EEDD"
+                android:focusable="false"
+                android:textColor="#4E342E"
+                android:textSize="14sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Meeting Place"
+            android:textColor="#4E342E"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxBackgroundMode="outline"
+            app:boxCornerRadius="8dp"
+            app:boxStrokeColor="#6D4C41">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etMeeting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#E1EEDD"
+                android:hint="Enter Meeting place"
+                android:textColor="#4E342E"
+                android:textSize="14sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <!-- Request Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubmitRequest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Submit Negotiation Request"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:paddingVertical="12dp"
+            app:cornerRadius="8dp"
+            app:backgroundTint="@color/blue"/>
+
+    </LinearLayout>
+</ScrollView>
