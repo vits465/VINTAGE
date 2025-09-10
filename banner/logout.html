@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logged Out</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.0/lottie.min.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        h2 {
+            color: #333;
+            margin-top: 20px;
+        }
+
+        #animation {
+            width: 250px;
+            height: 250px;
+        }
+
+        #fallback {
+            margin-top: 20px;
+            display: none;
+            font-size: 16px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div id="animation"></div>
+    <h2>Logging you out...</h2>
+    <div id="fallback">
+        <p>You have been logged out. You can now close this tab manually.</p>
+    </div>
+
+    <script>
+        // Working Lottie animation (Logout success)
+        var animation = lottie.loadAnimation({
+            container: document.getElementById('animation'),
+            renderer: 'svg',
+            loop: true,
+            autoplay: true,
+            path: 'https://assets5.lottiefiles.com/packages/lf20_jcikwtux.json'
+        });
+
+        // Attempt to close tab
+        window.onload = function () {
+            window.open('', '_self');
+            window.close();
+
+            setTimeout(function () {
+                document.getElementById("fallback").style.display = "block";
+            }, 1500);
+        };
+    </script>
+</body>
+</html>
